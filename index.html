@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Valentine's Day My Love</title>
+  <meta name="description" content="A romantic Valentine's Day love letter for the most special person in my life.">
+  <meta property="og:title" content="Happy Valentine's Day My Love">
+  <meta property="og:description" content="A romantic Valentine's Day love letter just for you.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ── Background Effects ─────────────────────────────── -->
+  <div class="ambient-glow"></div>
+  <div class="floating-hearts" id="floatingHearts"></div>
+  <div class="sparkles" id="sparkles"></div>
+
+  <!-- ── Background Music ────────────────────────────────── -->
+  <audio id="bgMusic" src="audio/background-music.mp3" preload="auto" loop></audio>
+
+  <!-- ── Voice Message Audio ────────────────────────────── -->
+  <audio id="voiceMessage" src="audio/voice-message.m4a" preload="auto"></audio>
+
+  <!-- ── Main Content ───────────────────────────────────── -->
+  <div class="relative z-10">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-header">
+        <div class="hero-divider">
+          <div class="hero-line"></div>
+          <div class="hero-heart-icon">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <div class="hero-line right"></div>
+        </div>
+
+        <h1 class="hero-title">Happy Valentine's Day</h1>
+        <p class="hero-subtitle">My Love</p>
+
+        <div class="hero-dots">
+          <div class="hero-dot"></div>
+          <div class="hero-dot"></div>
+          <div class="hero-dot"></div>
+        </div>
+      </div>
+
+      <!-- Envelope -->
+      <div class="envelope-wrap" onclick="openLetter()" tabindex="0" role="button" aria-label="Open your Valentine's love letter">
+        <div class="envelope-container">
+          <div class="envelope-body">
+            <div class="envelope-sheen"></div>
+            <div class="envelope-bottom">
+              <svg viewBox="0 0 400 150" preserveAspectRatio="none" style="width:100%;height:100%">
+                <path d="M0,0 L200,100 L400,0 L400,150 L0,150 Z" fill="rgba(90,15,25,0.6)" stroke="rgba(255,255,255,0.05)" stroke-width="0.5"/>
+              </svg>
+            </div>
+            <div class="envelope-flap">
+              <svg viewBox="0 0 400 130" preserveAspectRatio="none" style="width:100%;height:100%">
+                <path d="M0,130 L200,20 L400,130 Z" fill="rgba(110,18,30,0.8)" stroke="rgba(255,255,255,0.06)" stroke-width="0.5"/>
+              </svg>
+            </div>
+            <div class="envelope-seal">
+              <div class="seal-circle">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+            </div>
+            <div class="envelope-stamp"><span>V</span></div>
+          </div>
+        </div>
+        <p class="envelope-prompt" style="opacity:0.7">Click to open your letter</p>
+      </div>
+
+      <!-- CTA Buttons -->
+      <div class="action-area" id="actionArea">
+        <button class="btn btn-primary btn-glow" onclick="openLetter()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          Open My Heart
+        </button>
+      </div>
+
+      <div class="action-area hidden" id="readAgainArea">
+        <button class="btn btn-primary" style="opacity:0.85" onclick="openLetter()">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          Read Again
+        </button>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+      <div class="gallery-header">
+        <div class="hero-divider">
+          <div class="hero-line"></div>
+          <div class="hero-heart-icon">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <div class="hero-line right"></div>
+        </div>
+        <h2 class="gallery-title">Our Gallery of Love</h2>
+        <p class="gallery-subtitle">Every moment with you is a masterpiece</p>
+      </div>
+
+      <div class="carousel-wrapper">
+        <div class="carousel-fade-left"></div>
+        <div class="carousel-fade-right"></div>
+        <div class="carousel-track" id="carouselTrack"></div>
+      </div>
+    </section>
+
+    <!-- Footer Quote -->
+    <section class="footer-section">
+      <p class="footer-quote">"In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine."</p>
+      <p class="footer-author">&mdash; Maya Angelou</p>
+      <div class="footer-hearts">
+        <svg viewBox="0 0 24 24" width="14" height="14"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <svg viewBox="0 0 24 24" width="16" height="16"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <svg viewBox="0 0 24 24" width="16" height="16"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <svg viewBox="0 0 24 24" width="14" height="14"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </div>
+    </section>
+  </div>
+
+  <!-- ── Love Letter Modal ──────────────────────────────── -->
+  <div class="letter-overlay" id="letterOverlay">
+    <div class="letter-backdrop" onclick="closeLetter()"></div>
+    <div class="letter-container">
+      <div class="letter-paper">
+        <div class="letter-texture"></div>
+        <div class="letter-content-wrap">
+
+          <div class="letter-header">
+            <div class="letter-header-inner">
+              <div class="letter-header-line"></div>
+              <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <div class="letter-header-line right"></div>
+            </div>
+          </div>
+
+          <h2 class="letter-title">My Dearest Love</h2>
+
+          <div class="letter-body">
+            <p>Hi love! Happy Valentines Day. I would like to thank you for all you've done to me, I'm really grateful and thankful na dumating ka sa buhay ko. Kung alam mo lang gaano ako saya na mahalin ka sa araw araw at pinapangako ko sayo na hindi na mahihinto itong pag mamahal ko sayo. Aalagaan ko yung tiwala at pag mamahal na ibinigay mo sakin at pangako ko sayo na habang buhay kita mamahalin. Ipapakita ko at ipaparamdam ko sa pamilya mo na sobrang mahal kita at hindi kita kaya saktan.</p>
+            <p>Sorry love kung hindi kita mabigyan ng flowers ngayong valentines next time babawi ako sayo promise, alam kong hindi ako madaling mahalin may times na nakakaroon tayo ng hindi pag kakaunawaan dahil sakin, may mga pag kukulang at pag kakamali ako sayo minsan sorry for that love, pero hinding hindi ko magagawa ang mag loko sayo at mag sinungaling, di ko sisiraiin yung tiwala at pag mamahal mo sakin.</p>
+            <p>Apaka swerte ko na sa part na ako yung pinili mo sa dami na nag kakagusto sayo, kaya dun palang I'm so lucky, and I didn't expect na yung kaibigan ko dati ngayon minamahal ko na HAHAHAHA crush lang kita nun e, ngayon plano ko na makasama ka habang buhay at soon maging Mrs. Palma ko mwehehe.</p>
+            <p>I hope na maging successful tayo love, Always pray for our future darating din tayo sa mag kakapamilya tayo ng masaya at walang problema.</p>
+            <p class="letter-closing">Thank you so much love! I love you very much.</p>
+          </div>
+
+          <div class="letter-signature">
+            <p class="letter-signature-name">Forever Yours</p>
+            <div class="letter-signature-hearts">
+              <svg viewBox="0 0 24 24" width="12" height="12"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <svg viewBox="0 0 24 24" width="12" height="12"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+          </div>
+
+          <div class="letter-footer-divider">
+            <div class="letter-footer-line"></div>
+            <div class="letter-footer-dot"></div>
+            <div class="letter-footer-line right"></div>
+          </div>
+        </div>
+        <div class="letter-corner tl"></div>
+        <div class="letter-corner br"></div>
+      </div>
+
+      <div class="letter-close-wrap">
+        <button class="btn btn-close-letter" onclick="closeLetter()" id="closeLetterBtn">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          Close with Love
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Lightbox ───────────────────────────────────────── -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-backdrop" onclick="closeLightbox()"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-btn" id="lightboxPrev" onclick="lightboxNav(-1)">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="lightbox-img-wrap">
+        <img class="lightbox-img" id="lightboxImg" src="" alt="">
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+      <button class="lightbox-btn" id="lightboxNext" onclick="lightboxNav(1)">
+        <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+    <button class="lightbox-close" onclick="closeLightbox()">
+      <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+
+  <!-- ── Music Toggle ───────────────────────────────────── -->
+  <button class="music-btn" onclick="toggleMusic()" aria-label="Toggle music">
+    <svg id="musicOn" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+    <svg id="musicOff" viewBox="0 0 24 24" style="display:none"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+  </button>
+
+  <!-- ── Scripts ────────────────────────────────────────── -->
+  <script src="js/main.js"></script>
+</body>
+</html>
